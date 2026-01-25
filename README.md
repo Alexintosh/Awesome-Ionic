@@ -44,6 +44,7 @@ This repository is maintained by [Fikayo Adepoju](https://github.com/coderonflee
 - [Forum](https://forum.ionicframework.com/c/capacitor)
 - [Github Project](https://github.com/ionic-team/capacitor)
 - [Twitter](https://twitter.com/capacitorjs)
+- [lazycap](https://github.com/icarus-itcs/lazycap) - Terminal dashboard for Capacitor/Ionic development with device management, builds, live reload, and debugging tools.
 
 # Built With Ionic
 
