@@ -6,6 +6,7 @@
 
 This repository is maintained by [Fikayo Adepoju](https://github.com/coderonfleek) and [Alessio Delmonti](https://github.com/Alexintosh). For discussions about PRs and contributions, contact Fikayo via DM on [twitter](https://twitter.com/coderonfleek).
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Ionic framework workflow orchestration, automated hybrid mobile development management, and multi-agent coordination. MIT licensed.
 # Resources by Version
 
 - [General](#general)
