@@ -21,6 +21,7 @@
 
 ### Open source projects
 
+- [AI Gist](https://github.com/yarin-zhang/AI-Gist) - Open-source, local-first AI prompt manager built with Ionic Vue and Capacitor for iOS and Android
 - [Ionic Vue](https://www.npmjs.com/package/@ionic/vue)
 
 # Tutorials
