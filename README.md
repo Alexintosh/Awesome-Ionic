@@ -47,6 +47,7 @@ This repository is maintained by [Fikayo Adepoju](https://github.com/coderonflee
 
 # Built With Ionic
 
+- [AI Gist](https://github.com/yarin-zhang/AI-Gist) - Open-source, local-first AI prompt manager built with Ionic Vue and Capacitor for iOS and Android
 - [WhatsApp Clone](https://github.com/coderonfleek/whatsapp-clone)
 
 # Ionic Angular
