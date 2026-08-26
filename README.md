@@ -44,6 +44,7 @@ This repository is maintained by [Fikayo Adepoju](https://github.com/coderonflee
 - [Forum](https://forum.ionicframework.com/c/capacitor)
 - [Github Project](https://github.com/ionic-team/capacitor)
 - [Twitter](https://twitter.com/capacitorjs)
+- [Capgo](https://capgo.app/) - Live updates / OTA for Capacitor apps.
 
 # Built With Ionic
 
